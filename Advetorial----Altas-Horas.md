@@ -1,0 +1,7 @@
+<!-- PIXEL FERNANDO -->
+<!--PX-04-->
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=216919386165708&ev=PageView"/>
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=216919386165708&ev=View_AltasHoras"/>
+<!--PX-05-->
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=500350130646926&ev=PageView"/>
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=500350130646926&ev=View_AltasHoras"/>
